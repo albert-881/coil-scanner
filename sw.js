@@ -1,6 +1,6 @@
 // Service worker: keeps a copy of the app on the phone so it opens without signal.
 // Change the version number when you want to force every phone to drop its old copy.
-const CACHE = "coil-scanner-v1";
+const CACHE = "coil-scanner-v2";
 
 const APP_FILES = [
   "./",
@@ -12,6 +12,7 @@ const APP_FILES = [
   "auth.js",
   "queue.js",
   "offline-data.js",
+  "ocr.js",
 ];
 
 const LIBRARY_HOSTS = ["cdn.jsdelivr.net", "fonts.googleapis.com", "fonts.gstatic.com"];
