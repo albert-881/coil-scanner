@@ -12,6 +12,7 @@
 <script src="auth.js"></script>
 <script src="queue.js"></script>
 <script src="offline-data.js"></script>
+<script src="ocr.js"></script>
 <script>requireLogin();</script>
 <style>
   :root {
@@ -626,6 +627,8 @@
       setStatus("loadStatus", "Resumed the load in progress.", "info");
     }
   })();
+
+  setupReadNumber({ inputId: "manualCoil", statusId: "loadStatus", setStatus });
 </script>
 </body>
 </html>
