@@ -12,6 +12,7 @@
 <script src="auth.js"></script>
 <script src="queue.js"></script>
 <script src="offline-data.js"></script>
+<script src="ocr.js"></script>
 <script>requireLogin();</script>
 <style>
   :root {
@@ -450,6 +451,8 @@
   $("nextBtn").addEventListener("click", backToScan);
 
   startScanner();
+
+  setupReadNumber({ inputId: "manualCoil", statusId: "scanStatus", setStatus });
 </script>
 </body>
 </html>
